@@ -25,6 +25,7 @@ Claude and similar models can prepare financial work, and Cosimo runs Claude mod
 - [Funds](/funds/): Reporting, portfolio updates, and investor requests; an interactive quarterly portfolio-update example.
 - [Insurance](/insurance/): Renewal preparation, submission checks, claims-file summaries, and document follow-ups.
 - [Administrators & Advisers](/services/): Client reporting, document collection, and review packs for administration, accounting, and advisory firms.
+- [Buy a service](/financial-services/): Fixed-fee services. Acquisition cash verification matches twelve months of a seller's bank statements to the seller's books for a $1,000 fixed fee per company.
 - [Real estate](/re/): LP reports, investor statements, capital call notices, and distribution notices.
 - [Venture capital](/vc/): Founder updates, portfolio metrics, cash and runway, and LP reporting.
 - [Private equity](/pe/): Company actuals and budgets, variance commentary, portfolio packs, and LP reporting.

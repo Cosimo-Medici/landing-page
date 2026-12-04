@@ -138,6 +138,22 @@
       "destination": "/funds/index.html"
     },
     {
+      "source": "/financial-services",
+      "destination": "/financial-services/index.html"
+    },
+    {
+      "source": "/financial-services/",
+      "destination": "/financial-services/index.html"
+    },
+    {
+      "source": "/financial-services/acquisition-cash-verification",
+      "destination": "/financial-services/acquisition-cash-verification/index.html"
+    },
+    {
+      "source": "/financial-services/acquisition-cash-verification/",
+      "destination": "/financial-services/acquisition-cash-verification/index.html"
+    },
+    {
       "source": "/services",
       "destination": "/services/index.html"
     },

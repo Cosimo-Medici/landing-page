@@ -39,6 +39,9 @@ const HASHABLE = [
   ...(previews.length ? [{ src: 'css/articles.css', dir: 'css' }] : []),
   ...releaseAssets.filter(a => !(previews.length && a === 'css/articles.css')).map(a => ({ src: a, dir: path.dirname(a) })),
   { src: 'css/guides.css', dir: 'css' },
+  { src: 'css/cash-verification.css', dir: 'css' },
+  { src: 'js/cash-verification-intake.js', dir: 'js' },
+  ...['js/buyer-intake.js'].filter(a => !releaseAssets.includes(a)).map(a => ({ src: a, dir: 'js' })),
   { src: 'js/reporting-capacity.js', dir: 'js' },
   { src: 'css/fonts.css', dir: 'css' },
   { src: 'css/accessibility.css', dir: 'css' },
@@ -63,7 +66,7 @@ const HASHABLE = [
 ];
 
 // HTML files that reference the hashable assets
-const HTML_FILES = ['index.html', 'faq.html', 'about.html', 'founders.html', 'accessibility.html', '404.html', 'privacy.html', 'terms.html', ...['re', 'vc', 'pe', 'credit', 'hedge', 'banks', 'funds', 'services', 'insurance'].map(sector => `${sector}/index.html`)];
+const HTML_FILES = ['index.html', 'faq.html', 'about.html', 'founders.html', 'accessibility.html', '404.html', 'privacy.html', 'terms.html', ...['re', 'vc', 'pe', 'credit', 'hedge', 'banks', 'funds', 'services', 'insurance'].map(sector => `${sector}/index.html`), 'financial-services/index.html', 'financial-services/acquisition-cash-verification/index.html'];
 
 // Static assets to copy as-is (relative to SRC, stripped of public/ prefix in dist)
 const STATIC = [
@@ -147,8 +150,9 @@ for (const htmlFile of HTML_FILES) {
   const nested = htmlFile.includes('/');
   for (const r of replacements) {
     // Nested campaign routes resolve shared assets from the site root.
-    const sourcePath = nested ? `../${r.original}` : r.original;
-    const outputPath = nested ? `../${r.hashed}` : r.hashed;
+    const up = '../'.repeat(htmlFile.split('/').length - 1);
+    const sourcePath = nested ? `${up}${r.original}` : r.original;
+    const outputPath = nested ? `${up}${r.hashed}` : r.hashed;
     html = html.split(sourcePath).join(outputPath);
   }
 
@@ -172,6 +176,7 @@ fs.cpSync(path.join(SRC, 'public/fonts'), path.join(DIST, 'fonts'), { recursive:
 
 fs.cpSync(path.join(SRC, 'public/product-demo'), path.join(DIST, 'product-demo'), { recursive: true });
 fs.cpSync(path.join(SRC, 'public/brand'), path.join(DIST, 'brand'), { recursive: true });
+fs.cpSync(path.join(SRC, 'public/downloads'), path.join(DIST, 'downloads'), { recursive: true });
 
 // Discovery pages run first so release pages append to the finished sitemap.
 require('./scripts/build-discovery.cjs')({src:SRC,dist:DIST,replacements});

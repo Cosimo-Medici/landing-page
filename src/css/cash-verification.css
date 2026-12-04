@@ -1,0 +1,27 @@
+/* Page-specific additions for the financial services pages. Everything else reuses the shared site styles. */
+.cv-list { list-style: disc; padding-left: 1.2em; font: 15px/1.75 'Space Grotesk', sans-serif; color: var(--cream-dim); }
+.cv-list li { padding-block: 3px; }
+.cv-sub { font: 400 28px/1.2 'EB Garamond', serif; margin: 40px 0 18px; }
+.cv-record { font: 13px/1.6 'IBM Plex Mono', monospace; overflow-wrap: anywhere; }
+.home-work-grid .cv-record { color: var(--cream); margin-bottom: 14px; }
+.cv-source { font: 12px/1.6 'IBM Plex Mono', monospace; color: var(--cream-dim); overflow-wrap: anywhere; }
+.cv-grid { border: 1px solid var(--border-strong); background: var(--bg-elevated); padding: 6px 14px; }
+.cv-grid caption { text-align: left; padding: 12px 0; font: 13px/1.5 'Space Grotesk', sans-serif; color: var(--cream-dim); }
+.cv-grid td { text-align: center; }
+.cv-grid .cv-diff { font-weight: 700; text-decoration: underline; }
+.cv-note { max-width: 850px; margin-top: 18px; font: 13px/1.75 'Space Grotesk', sans-serif; color: var(--cream-dim); }
+.cv-downloads { list-style: none; display: flex; flex-wrap: wrap; gap: 14px; }
+.cv-downloads .btn-line { display: inline-block; }
+.cv-form { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; max-width: 900px; }
+.cv-form label { display: grid; gap: .5rem; align-content: start; font: 14px/1.5 'Space Grotesk', sans-serif; color: var(--cream); }
+.cv-form small { color: var(--cream-dim); }
+.cv-form input, .cv-form select { width: 100%; padding: .8rem; border: 1px solid var(--border-strong); background: var(--bg-elevated); color: var(--cream); font: inherit; }
+.cv-form .wide { grid-column: 1 / -1; }
+.cv-warning { padding: 14px 18px; border-left: 2px solid var(--home-accent); background: var(--bg-surface); font: 14px/1.6 'Space Grotesk', sans-serif; }
+.cv-result { max-width: 900px; overflow-wrap: anywhere; white-space: pre-wrap; font: .8rem/1.5 'IBM Plex Mono', monospace; padding: 1rem; background: var(--bg-surface); margin-top: 1rem; }
+#cv-actions { max-width: 900px; margin-top: 1rem; }
+#cv-actions p:last-child { display: flex; flex-wrap: wrap; gap: .75rem; }
+.cv-close-ctas { justify-content: center; }
+.cv-price { font: 400 22px/1.3 'EB Garamond', serif; color: var(--cream); margin: 14px 0 20px; }
+.home-fit .faq-list { min-width: 0; }
+@media (max-width: 640px) { .cv-form { grid-template-columns: 1fr; } .cv-sub { font-size: 24px; } }
