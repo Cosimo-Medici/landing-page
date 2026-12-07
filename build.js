@@ -40,7 +40,6 @@ const HASHABLE = [
   ...releaseAssets.filter(a => !(previews.length && a === 'css/articles.css')).map(a => ({ src: a, dir: path.dirname(a) })),
   { src: 'css/guides.css', dir: 'css' },
   { src: 'css/cash-verification.css', dir: 'css' },
-  { src: 'js/cash-verification-intake.js', dir: 'js' },
   ...['js/buyer-intake.js'].filter(a => !releaseAssets.includes(a)).map(a => ({ src: a, dir: 'js' })),
   { src: 'js/reporting-capacity.js', dir: 'js' },
   { src: 'css/fonts.css', dir: 'css' },
@@ -66,7 +65,7 @@ const HASHABLE = [
 ];
 
 // HTML files that reference the hashable assets
-const HTML_FILES = ['index.html', 'faq.html', 'about.html', 'founders.html', 'accessibility.html', '404.html', 'privacy.html', 'terms.html', ...['re', 'vc', 'pe', 'credit', 'hedge', 'banks', 'funds', 'services', 'insurance'].map(sector => `${sector}/index.html`), 'financial-services/index.html', 'financial-services/acquisition-cash-verification/index.html'];
+const HTML_FILES = ['index.html', 'faq.html', 'about.html', 'founders.html', 'accessibility.html', '404.html', 'privacy.html', 'terms.html', ...['re', 'vc', 'pe', 'credit', 'hedge', 'banks', 'funds', 'services', 'insurance'].map(sector => `${sector}/index.html`), 'financial-services/index.html', 'financial-services/acquisition-cash-verification/index.html', 'financial-services/acquisition-cash-verification/upload/index.html'];
 
 // Static assets to copy as-is (relative to SRC, stripped of public/ prefix in dist)
 const STATIC = [

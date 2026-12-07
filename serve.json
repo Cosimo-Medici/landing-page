@@ -154,6 +154,14 @@
       "destination": "/financial-services/acquisition-cash-verification/index.html"
     },
     {
+      "source": "/financial-services/acquisition-cash-verification/upload",
+      "destination": "/financial-services/acquisition-cash-verification/upload/index.html"
+    },
+    {
+      "source": "/financial-services/acquisition-cash-verification/upload/",
+      "destination": "/financial-services/acquisition-cash-verification/upload/index.html"
+    },
+    {
       "source": "/services",
       "destination": "/services/index.html"
     },
